@@ -1,0 +1,7 @@
+xarray
+zarr
+s3fs
+dask
+pandas
+matplotlib
+scikit-learn
